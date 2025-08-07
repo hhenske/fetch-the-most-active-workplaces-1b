@@ -6,6 +6,8 @@
   "private": true,
   "license": "UNLICENSED",
   "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
     "setup:server": "cd server && npm install",
     "setup:client": "cd client && npm install",
     "setup": "npm run setup:server && npm run setup:client",
@@ -27,7 +29,7 @@
     "@types/node": "^24.2.0",
     "prisma": "^6.13.0",
     "ts-node": "10.9.2",
-    "typescript": "^5.1.3"
+    "typescript": "^5.9.2"
   },
   "dependencies": {
     "@nestjs/common": "^11.1.6",
