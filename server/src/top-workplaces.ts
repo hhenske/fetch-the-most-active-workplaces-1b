@@ -1,4 +1,6 @@
 import { PrismaClient } from '@prisma/client';
+import { Shift, Workplace } from '@prisma/client';
+
 
 const prisma = new PrismaClient();
 
